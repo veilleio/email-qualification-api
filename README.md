@@ -50,7 +50,7 @@ Deep email deliverability verification. Performs full Email Validation plus SMTP
 
 | Parameter | In | Type | Required | Description |
 |---|---|---|---|---|
-| `query` | query | string | ✅ | The email address to qualify (e.g. `john@example.com`). Automatically normalized to lowercase. |
+| `query` | query | string | ✅ | Email address to qualify. The call runs Email Validation, then an SMTP inbox check and catch-all detection. The address is normalized to lowercase. |
 
 ### Python example
 
@@ -190,7 +190,7 @@ Example response from the API reference, abridged.
 | `disposable` | boolean |  |
 | `risk_score` | integer |  |
 | `smtp_valid` | boolean |  |
-| `did_you_mean` | object |  |
+| `did_you_mean` | null |  |
 | `has_gravatar` | boolean |  |
 | `relay_domain` | boolean |  |
 | `role_account` | boolean |  |
